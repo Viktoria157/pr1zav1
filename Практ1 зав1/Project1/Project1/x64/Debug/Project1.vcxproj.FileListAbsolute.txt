@@ -1,0 +1,6 @@
+C:\Users\HP\source\repos\Project1\Project1\x64\Debug\Project1.vcxproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Project1\Project1\x64\Debug\Project1.MyForm.resources
+C:\Users\HP\source\repos\Project1\Project1\x64\Debug\Project1.vcxproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Desktop\Практичні 2см\Практ1 зав1\Project1\Project1\x64\Debug\Project1.vcxproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\Практичні 2см\Практ1 зав1\Project1\Project1\x64\Debug\Project1.MyForm.resources
+C:\Users\Admin\OneDrive\Desktop\Практичні 2см\Практ1 зав1\Project1\Project1\x64\Debug\Project1.vcxproj.GenerateResource.cache
